@@ -163,10 +163,6 @@ new_sqlite_classes = [
 name = "pile"
 minify = true
 
-routes = [
-  { pattern = "pile.nyc", custom_domain = true },
-  { pattern = "app.pile.nyc", custom_domain = true },
-]
 # Required for `wrangler versions upload --preview-alias` branch previews
 # (<alias>-pile.vortex-nyc.workers.dev) — cloudflare-ci runs that on
 # non-main artifact pushes.
@@ -319,7 +315,7 @@ name = "EMAIL"
 [env.staging]
 name = "pile-staging"
 
-routes = [{ pattern = "staging.pile.nyc", custom_domain = true }]
+routes = []
 
 [env.staging.vars]
 BETTER_AUTH_URL = "https://staging.pile.nyc"
